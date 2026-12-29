@@ -1,0 +1,27 @@
+name: Import project source
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract reviewed source
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          root = Path.cwd().resolve()
+          with ZipFile("project-source.zip") as archive:
+              for name in archive.namelist():
+                  destination = (root / name).resolve()
+                  if not destination.is_relative_to(root) or name.startswith(".git/") or name.startswith(".github/"):
+                      raise ValueError("Unsafe archive path")
+              archive.extractall(root)
+          PY
+          git rm project-source.zip
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Publish reviewed project sources and documentation"
+          git push
