@@ -1,0 +1,9 @@
+{
+  "name": "skindesk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Автономное пространство персонального ухода",
+  "scripts": { "start": "node server.mjs", "test": "node --test", "build": "node scripts/build.mjs" },
+  "engines": { "node": ">=20" }
+}

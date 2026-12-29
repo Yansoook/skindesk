@@ -1,0 +1,7 @@
+import {hairEvidence,hairLevelLabels,hairSources} from './hair-evidence.js';
+export function renderHairEvidence(strategy,{esc}){
+ if(!strategy?.loss)return '';
+ const relevant=hairEvidence.filter(i=>strategy.relevantIds.includes(i.id));
+ const row=(i)=>`<article class="hair-evidence-entry"><strong>${esc(i.name)} <small>${esc(i.inci)}</small></strong><span class="pill">${esc(hairLevelLabels[i.level]||i.level)}</span><p>${esc(i.route)}. ${esc(i.note)}</p><small>Основание: ${i.sourceIds.map(id=>{const s=hairSources.find(s=>s.id===id);return s?.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`:esc(s?.title||id);}).join(' · ')}</small></article>`;
+ return `<section class="hair-evidence-panel"><h3>Почему выбран такой комплекс</h3>${strategy.reasons.map(t=>`<p>${esc(t)}</p>`).join('')}${relevant.length?`<details open><summary>Направления под ваши ответы</summary>${relevant.map(row).join('')}</details>`:''}<details><summary>Вся база активов для волос и кожи головы · ${hairEvidence.length} записей</summary><p>Справочник, а не список назначений. Лекарства относятся к определённым диагнозам и не становятся компонентами косметического шампуня. Ограниченные исследования и предварительные косметические данные обозначены отдельно. База не претендует на исчерпывающий перечень всех методов лечения.</p>${hairEvidence.map(row).join('')}</details></section>`;
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "route": "page page-profile",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-skin",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-program",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-calendar",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-products",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-compatibility",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-challenge",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-observations",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-consultation",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-settings",
+    "scroll": 1440,
+    "width": 1440
+  },
+  {
+    "route": "page page-profile",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-skin",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-program",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-calendar",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-products",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-compatibility",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-challenge",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-observations",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-consultation",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-settings",
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "route": "page page-profile",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-skin",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-program",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-calendar",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-products",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-compatibility",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-challenge",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-observations",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-consultation",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-settings",
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "route": "page page-profile",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-skin",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-program",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-calendar",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-products",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-compatibility",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-challenge",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-observations",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-consultation",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-settings",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "route": "page page-profile",
+    "scroll": 360,
+    "width": 360
+  },
+  {
+    "route": "page page-skin",
+    "scroll": 360,
+    "width": 360
+  },
+  {
+    "route": "page page-program",
+    "scroll": 360,
+    "width": 360
+  },
+  {
+    "route": "page page-calendar",
+    "scroll": 360,
+    "width": 360
+  },
+  {
+    "route": "page page-products",
+    "scroll": 360,
+    "width": 360
+  },
+  {
+    "route": "page page-compatibility",
+    "scroll": 360,
+    "width": 360
+  },
+  {
+    "route": "page page-challenge",
+    "scroll": 360,
+    "width": 360
+  },
+  {
+    "route": "page page-observations",
+    "scroll": 360,
+    "width": 360
+  },
+  {
+    "route": "page page-consultation",
+    "scroll": 360,
+    "width": 360
+  },
+  {
+    "route": "page page-settings",
+    "scroll": 360,
+    "width": 360
+  }
+]
